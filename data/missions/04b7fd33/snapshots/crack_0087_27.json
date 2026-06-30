@@ -1,0 +1,32 @@
+{
+  "issue_id": "crack_0087",
+  "class_name": "crack",
+  "confidence": 0.6512500000000001,
+  "bbox": [
+    986.2,
+    150.0,
+    1053.5,
+    368.5
+  ],
+  "severity": null,
+  "telemetry": {
+    "battery": 85.9,
+    "altitude": 14.8,
+    "velocity": [
+      -0.52,
+      1.59,
+      0.0
+    ],
+    "yaw": 347.9,
+    "gps": {
+      "lat": 19.0759408,
+      "lon": 72.8778525
+    },
+    "flight_mode": "GUIDED",
+    "optical_flow_active": true,
+    "last_updated": 1778919638.6291487
+  },
+  "timestamp": 1778919639.1539047,
+  "mission_id": "04b7fd33",
+  "crop_path": "data\\missions\\04b7fd33\\snapshots\\crack_0087_27_crop.jpg"
+}

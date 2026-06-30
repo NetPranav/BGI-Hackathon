@@ -1,0 +1,31 @@
+{
+  "issue_id": "rust_244",
+  "class_name": "rust",
+  "confidence": 0.749,
+  "bbox": [
+    544.6,
+    355.5,
+    720.6,
+    504.2
+  ],
+  "severity": "moderate",
+  "telemetry": {
+    "battery": 85.9,
+    "altitude": 14.9,
+    "velocity": [
+      0.72,
+      0.3,
+      0.0
+    ],
+    "yaw": 355.2,
+    "gps": {
+      "lat": 19.0758554,
+      "lon": 72.8776936
+    },
+    "flight_mode": "GUIDED",
+    "optical_flow_active": true,
+    "last_updated": 1778335312.3895621
+  },
+  "timestamp": 1778335312.7052147,
+  "mission_id": null
+}

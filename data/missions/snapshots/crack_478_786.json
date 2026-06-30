@@ -1,0 +1,31 @@
+{
+  "issue_id": "crack_478",
+  "class_name": "crack",
+  "confidence": 0.745,
+  "bbox": [
+    739.1,
+    92.4,
+    906.8,
+    204.6
+  ],
+  "severity": "moderate",
+  "telemetry": {
+    "battery": 84.5,
+    "altitude": 15.1,
+    "velocity": [
+      -0.97,
+      -0.24,
+      0.0
+    ],
+    "yaw": 353.1,
+    "gps": {
+      "lat": 19.0756179,
+      "lon": 72.8776073
+    },
+    "flight_mode": "GUIDED",
+    "optical_flow_active": true,
+    "last_updated": 1778335537.977482
+  },
+  "timestamp": 1778335538.1395671,
+  "mission_id": null
+}

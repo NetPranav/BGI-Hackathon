@@ -1,0 +1,31 @@
+{
+  "issue_id": "leakage_005",
+  "class_name": "leakage",
+  "confidence": 0.672,
+  "bbox": [
+    814.9,
+    76.9,
+    977.0,
+    159.5
+  ],
+  "severity": "moderate",
+  "telemetry": {
+    "battery": 87.0,
+    "altitude": 14.8,
+    "velocity": [
+      1.08,
+      0.1,
+      0.0
+    ],
+    "yaw": 355.6,
+    "gps": {
+      "lat": 19.0760065,
+      "lon": 72.8777115
+    },
+    "flight_mode": "GUIDED",
+    "optical_flow_active": true,
+    "last_updated": 1778334077.2213476
+  },
+  "timestamp": 1778334077.4504118,
+  "mission_id": null
+}

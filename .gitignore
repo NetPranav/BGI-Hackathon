@@ -1,0 +1,10 @@
+reconstruction_tools/colmap/bin/
+*.dll
+*.exe
+*.pt
+*.mp4
+reconstruction_tools/colmap/bin/
+*.dll
+*.exe
+*.pt
+*.mp4

@@ -1,0 +1,31 @@
+{
+  "issue_id": "no_helmet_353",
+  "class_name": "no_helmet",
+  "confidence": 0.861,
+  "bbox": [
+    375.3,
+    343.2,
+    473.1,
+    465.6
+  ],
+  "severity": null,
+  "telemetry": {
+    "battery": 84.2,
+    "altitude": 16.0,
+    "velocity": [
+      -1.38,
+      0.29,
+      0.0
+    ],
+    "yaw": 338.7,
+    "gps": {
+      "lat": 19.0755485,
+      "lon": 72.8774877
+    },
+    "flight_mode": "GUIDED",
+    "optical_flow_active": true,
+    "last_updated": 1778335595.0801723
+  },
+  "timestamp": 1778335595.491856,
+  "mission_id": null
+}

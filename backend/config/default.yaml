@@ -1,0 +1,118 @@
+# ─────────────────────────────────────────────────────────────────
+# SkyInspect AI — Phase 1: Communication & Streaming Foundation
+# Backend: AI Infrastructure Intelligence Engine
+# ─────────────────────────────────────────────────────────────────
+
+# ── Network / Tailscale ─────────────────────────────────────────
+network:
+  tailscale_enabled: true
+  jetson_tailscale_ip: "100.x.x.x"
+
+# ── Video Stream ────────────────────────────────────────────────
+video:
+  source_type: "RTSP"                  # RTSP or FILE
+  rtsp_url: "rtsp://100.x.x.x:8554/live"
+  file_source: "bridge_video.mp4"      # fallback for dev/simulator
+  buffer_size: 60                      # circular frame buffer length
+  target_fps: 30                       # max FPS from source
+  reconnect_base_seconds: 1.0
+  reconnect_max_seconds: 30.0
+
+# ── Recording ───────────────────────────────────────────────────
+recording:
+  enabled: true
+  output_dir: "data/recordings"
+  video_codec: "mp4v"
+  video_fps: 10.0
+  snapshot_interval: 5                 # save keyframe every N seconds
+
+# ── Telemetry ───────────────────────────────────────────────────
+telemetry:
+  ws_url: "ws://100.x.x.x:8765"
+  stale_threshold_seconds: 3.0
+  timeout_seconds: 3.0
+
+# ── Inspection ──────────────────────────────────────────────────
+inspection:
+  ws_url: "ws://100.x.x.x:8766"
+  stale_threshold_seconds: 5.0
+
+# ── Mission ─────────────────────────────────────────────────────
+mission:
+  data_dir: "data/missions"
+  frame_interval: 3                    # save keyframe every N frames
+  video_fps: 10.0
+  video_codec: "mp4v"
+
+# ── Database ────────────────────────────────────────────────────
+database:
+  url_override: ""                     # leave empty for default SQLite
+
+# ── Server ──────────────────────────────────────────────────────
+server:
+  host: "0.0.0.0"
+  port: 8000
+  cors_origins:
+    - "http://localhost:5173"
+    - "http://localhost:3000"
+
+# ── Logging ─────────────────────────────────────────────────────
+logging:
+  level: "INFO"
+  file_logging: true
+
+# ── Simulator ──────────────────────────────────────────────────
+simulator:
+  enabled: true                        # generate fake data for dev
+  interval_ms: 500
+
+# ── AI Vision Engine (Phase 2) ─────────────────────────────────
+ai:
+  enabled: true
+  gpu_device: 0
+
+  yolo:
+    model_path: "crack.pt"
+    confidence: 0.50
+    iou_threshold: 0.45
+    max_detections: 50
+
+  tracking:
+    type: "iou"                        # iou | bytetrack
+    iou_threshold: 0.3
+    max_lost: 30                       # frames before dropping track
+    min_hits: 4                        # minimum hits to confirm
+
+  segmentation:
+    enabled: true
+    method: "contour"                  # contour | sam2
+    sam_model_path: "models/sam/sam2.pt"
+
+  depth:
+    enabled: false                     # heavy; enable when needed
+    model: "depth_anything_v2_vits"
+
+  vlm:
+    enabled: true
+    provider: "template"               # template | api
+    model: "qwen2-vl"
+    api_url: ""
+
+  snapshots:
+    enabled: true
+    confidence_threshold: 0.50
+    cooldown_seconds: 60
+
+  alerts:
+    enabled: true
+    cooldown_seconds: 120
+
+  overlay:
+    enable_boxes: true
+    enable_labels: true
+    enable_tracking_ids: true
+    enable_masks: true
+
+  performance:
+    max_inference_fps: 10
+    inference_queue_size: 4

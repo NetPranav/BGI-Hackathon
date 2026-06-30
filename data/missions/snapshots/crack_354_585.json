@@ -1,0 +1,31 @@
+{
+  "issue_id": "crack_354",
+  "class_name": "crack",
+  "confidence": 0.751,
+  "bbox": [
+    585.3,
+    162.1,
+    723.1,
+    235.1
+  ],
+  "severity": "moderate",
+  "telemetry": {
+    "battery": 85.1,
+    "altitude": 15.3,
+    "velocity": [
+      -0.51,
+      1.04,
+      0.0
+    ],
+    "yaw": 3.2,
+    "gps": {
+      "lat": 19.0756561,
+      "lon": 72.8777231
+    },
+    "flight_mode": "GUIDED",
+    "optical_flow_active": true,
+    "last_updated": 1778335439.2965438
+  },
+  "timestamp": 1778335439.4815078,
+  "mission_id": null
+}
