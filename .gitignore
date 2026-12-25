@@ -8,3 +8,7 @@ reconstruction_tools/colmap/bin/
 *.exe
 *.pt
 *.mp4
+
+# local secrets
+backend/.env
+.env
